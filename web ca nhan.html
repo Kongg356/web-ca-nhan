@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lê Sỹ Vượng - Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --bg-dark: #050a10;
+            --card-dark: #101824;
+            --neon-blue: #00d2ff;
+            --text-gray: #a0aec0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* --- HEADER --- */
+        header {
+            background: linear-gradient(180deg, #001a33 0%, var(--bg-dark) 100%);
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom: 1px solid rgba(0, 210, 255, 0.3);
+        }
+
+        .avatar-circle {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: var(--card-dark);
+            border: 3px solid var(--neon-blue);
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 20px rgba(0, 210, 255, 0.5);
+            transition: 0.4s;
+        }
+
+        .avatar-circle:hover {
+            transform: rotate(10deg) scale(1.1);
+        }
+
+        .avatar-circle i {
+            font-size: 3.5rem;
+            color: var(--neon-blue);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            letter-spacing: 2px;
+            color: white;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            color: var(--neon-blue);
+            font-weight: 300;
+        }
+
+        /* --- BODY (GRID) --- */
+        .container {
+            flex: 1;
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .box-shadow {
+            background: var(--card-dark);
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            /* Hiệu ứng đổ bóng sâu theo yêu cầu */
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5), 
+                        0 4px 10px rgba(0, 210, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .box-shadow:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 210, 255, 0.2);
+            border-color: var(--neon-blue);
+        }
+
+        .box-shadow i {
+            font-size: 2rem;
+            color: var(--neon-blue);
+            margin-bottom: 15px;
+        }
+
+        .box-shadow h3 {
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+            color: #fff;
+        }
+
+        .box-shadow p {
+            font-size: 0.95rem;
+            color: var(--text-gray);
+            line-height: 1.5;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: #000;
+            padding: 20px;
+            text-align: center;
+            border-top: 2px solid var(--neon-blue);
+        }
+
+        .phone {
+            color: var(--neon-blue);
+            font-weight: bold;
+            font-size: 1.1rem;
+            text-decoration: none;
+        }
+
+        /* Đáp ứng mobile */
+        @media (max-width: 600px) {
+            .container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="avatar-circle">
+            <i class="fa-solid fa-user-gear"></i>
+        </div>
+        <h1>LÊ SỸ VƯỢNG</h1>
+        <p>MSSV: 24103107</p>
+    </header>
+
+    <div class="container">
+        <div class="box-shadow">
+            <i class="fa-solid fa-gamepad"></i>
+            <h3>Sở thích</h3>
+            <p>Hành động, Toán học</p>
+        </div>
+
+        <div class="box-shadow">
+            <i class="fa-solid fa-brain"></i>
+            <h3>Tính cách</h3>
+            <p>Thích hoàn hảo, Logic</p>
+        </div>
+
+        <div class="box-shadow">
+            <i class="fa-solid fa-address-card"></i>
+            <h3>Cá nhân</h3>
+            <p>Tên: LÊ SỸ VƯỢNG<br>Nơi ở: Ea Kao</p>
+        </div>
+
+        <div class="box-shadow">
+            <i class="fa-solid fa-school"></i>
+            <h3>Học tập</h3>
+            <p>Ngành CNTT<br>Đại học Tây Nguyên</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="phone">
+            <i class="fa-solid fa-phone"></i> sdt: 0359010473
+        </div>
+    </footer>
+
+</body>
+</html>
